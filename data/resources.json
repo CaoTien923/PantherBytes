@@ -1,0 +1,39 @@
+{
+  "resources": [
+    {
+      "id": 1,
+      "title": "15 Career Success Tips for Students to Get Massive Growth In Life",
+      "type": "article",
+      "description": "There are some career success tips that can be advantageous to enhance and build your career.",
+      "link": "https://distanceeducationschool.com/blog/career-success-tips/"
+    },
+    {
+      "id": 2,
+      "title": "A quick guide to career planning (PDF)",
+      "type": "ebook",
+      "description": "This guide will help you to start thinking about your career, researching your options and creating a plan.",
+      "link": "/assets/resources/careerplanning.pdf"
+    },
+    {
+      "id": 3,
+      "title": "Interview Preparation Checklist",
+      "type": "checklist",
+      "description": "Step-by-step checklist to ensure you are ready for your job interview.",
+      "link": "/assets/resources/Interview-Preparation-Checklist.pdf"
+    },
+    {
+      "id": 4,
+      "title": "Webinar: Study Abroad Opportunities",
+      "type": "webinar",
+      "description": "Watch this recorded webinar to explore scholarship opportunities and study abroad tips.",
+      "link": "https://www.youtube.com/watch?v=xHmETOvXrbU"
+    },
+    {
+      "id": 5,
+      "title": "How to write a good resume",
+      "type": "article",
+      "description": "Learn how to craft a professional resume that gets noticed.",
+      "link": "https://www.jobbank.gc.ca/findajob/resources/write-good-resume"
+    }
+  ]
+}

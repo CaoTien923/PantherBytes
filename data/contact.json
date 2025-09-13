@@ -1,0 +1,11 @@
+{
+  
+  "contactInfo": {
+    "email": "dcode9925@gmail.com",
+    "phone": "0912345678",
+    "address": "21bis Hau Giang, District 4, Ho Chi Minh City, Vietnam"
+  },
+  "map": {
+    "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.0467599714316!2d106.6634387!3d10.807730699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3175293ca6cabe9b%3A0xfe7e5f0c4d1672c3!2zMjFCaXMgSOG6rXUgR2lhbmcsIFBoxrDhu51uZyA0LCBUw6JuIELDrG5oLCBI4buTIENow60gTWluaA!5e0!3m2!1svi!2s!4v1757520399252!5m2!1svi!2s"
+  }
+}

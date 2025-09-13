@@ -1,0 +1,104 @@
+{
+  "stories": [
+    {
+      "id": "story1",
+      "name": "Tom Nguyen",
+      "title": "From IT Student to Developer in Japan",
+      "career": "Software Developer",
+      "summary": "Tom shares how he overcame financial and academic challenges to win a scholarship and now works at a tech firm in Tokyo.",
+      "userType": "student",
+      "domain": "Engineering",
+      "photo": "/images/1.png"
+    },
+    {
+      "id": "story2",
+      "name": "Tina Le",
+      "title": "Switching Gears: Accountant to Marketing Pro",
+      "career": "Digital Marketer",
+      "summary": "Tina shares her career switch journey, learning digital skills online while working full-time.",
+      "userType": "professional",
+      "domain": "Business",
+      "photo": "/images/2.png"
+    },
+    {
+      "id": "story3",
+      "name": "Harry Tran",
+      "title": "Landing My First Job After Graduation",
+      "career": "Customer Service Representative",
+      "summary": "Harry talks about job hunting after graduation and how internships and soft skills helped him secure his first offer.",
+      "userType": "graduate",
+      "domain": "Customer Service",
+      "photo": "/images/3.png"
+    },
+    {
+      "id": "story4",
+      "name": "Luna Pham",
+      "title": "Becoming a Graphic Designer Without a Degree",
+      "career": "Graphic Designer",
+      "summary": "Luna shares her path learning design through online resources and freelance gigs to build a strong portfolio.",
+      "userType": "student",
+      "domain": "Arts",
+      "photo": "/images/4.png"
+    },
+    {
+      "id": "story5",
+      "name": "Kevin Nguyen",
+      "title": "Returning to School at 32",
+      "career": "IT Specialist",
+      "summary": "Kevin tells his story of returning to college in his 30s and starting a new career in tech.",
+      "userType": "professional",
+      "domain": "Engineering",
+      "photo": "/images/5.png"
+    },
+    {
+      "id": "story6",
+      "name": "Anna Bui",
+      "title": "The Power of Peer Tutoring",
+      "career": "Peer Tutor",
+      "summary": "Anna shares how becoming a tutor helped her both academically and socially, building her confidence.",
+      "userType": "student",
+      "domain": "Education",
+      "photo": "/images/6.png"
+    },
+    {
+      "id": "story7",
+      "name": "Alice Johnson",
+      "title": "From Curiosity to Tesla Engineer",
+      "career": "Mechanical Engineer",
+      "summary": "From a curious student to a successful mechanical engineer working at Tesla.",
+      "userType": "graduate",
+      "domain": "Engineering",
+      "photo": "/images/7.png"
+    },
+    {
+      "id": "story8",
+      "name": "David Lee",
+      "title": "Becoming a Neurosurgeon",
+      "career": "Neurosurgeon",
+      "summary": "Became a leading neurosurgeon after years of dedication and global internships.",
+      "userType": "professional",
+      "domain": "Medicine",
+      "photo": "/images/8.png"
+    },
+    {
+      "id": "story9",
+      "name": "Sophia Martinez",
+      "title": "Building a Career in Arts",
+      "career": "Artist",
+      "summary": "Turned her passion for painting into a thriving art exhibition business.",
+      "userType": "graduate",
+      "domain": "Arts",
+      "photo": "/images/9.png"
+    },
+    {
+      "id": "story10",
+      "name": "Michael Brown",
+      "title": "From Student Entrepreneur to Startup Founder",
+      "career": "Startup Founder",
+      "summary": "Started as a student entrepreneur, now runs a successful tech startup.",
+      "userType": "professional",
+      "domain": "Business",
+      "photo": "/images/10.png"
+    }
+  ]
+}

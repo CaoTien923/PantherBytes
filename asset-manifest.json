@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/PantherBytes/static/css/main.72588e98.css",
+    "main.js": "/PantherBytes/static/js/main.03039c0a.js",
+    "static/js/389.957b70f9.chunk.js": "/PantherBytes/static/js/389.957b70f9.chunk.js",
+    "static/js/239.f41060e0.chunk.js": "/PantherBytes/static/js/239.f41060e0.chunk.js",
+    "static/js/977.1120d701.chunk.js": "/PantherBytes/static/js/977.1120d701.chunk.js",
+    "static/js/455.ee0ee9e6.chunk.js": "/PantherBytes/static/js/455.ee0ee9e6.chunk.js",
+    "index.html": "/PantherBytes/index.html",
+    "main.72588e98.css.map": "/PantherBytes/static/css/main.72588e98.css.map",
+    "main.03039c0a.js.map": "/PantherBytes/static/js/main.03039c0a.js.map",
+    "389.957b70f9.chunk.js.map": "/PantherBytes/static/js/389.957b70f9.chunk.js.map",
+    "239.f41060e0.chunk.js.map": "/PantherBytes/static/js/239.f41060e0.chunk.js.map",
+    "977.1120d701.chunk.js.map": "/PantherBytes/static/js/977.1120d701.chunk.js.map",
+    "455.ee0ee9e6.chunk.js.map": "/PantherBytes/static/js/455.ee0ee9e6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.72588e98.css",
+    "static/js/main.03039c0a.js"
+  ]
+}

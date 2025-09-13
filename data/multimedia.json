@@ -1,0 +1,54 @@
+{
+  "resources": [
+    {
+      "id": 1,
+      "title": "Career Guidance: Staying Motivated",
+      "type": "video",
+      "category": "motivation",
+      "userType": ["student", "graduate", "professional"],
+      "embedUrl": "https://www.youtube.com/embed/MIjH8MCbONI",
+      "thumbnailUrl": "https://img.youtube.com/vi/MIjH8MCbONI/hqdefault.jpg",
+      "transcript": "This video provides practical strategies to stay motivated in your career journey, with real stories from professionals."
+    },
+    {
+      "id": 2,
+      "title": "How to Build a Successful Career Path",
+      "type": "video",
+      "category": "career-advice",
+      "userType": ["graduate", "professional"],
+      "embedUrl": "https://www.youtube.com/embed/pPnAX3iZxuA",
+      "thumbnailUrl": "https://img.youtube.com/vi/pPnAX3iZxuA/hqdefault.jpg",
+      "transcript": "A career coach discusses how to plan your career path, set milestones, and make informed decisions along the way."
+    },
+    {
+      "id": 3,
+      "title": "Interview Skills for Students & Graduates",
+      "type": "video",
+      "category": "job-roles",
+      "userType": ["student", "graduate"],
+      "embedUrl": "https://www.youtube.com/embed/MNi0lCIYJN8",
+      "thumbnailUrl": "https://img.youtube.com/vi/MNi0lCIYJN8/hqdefault.jpg",
+      "transcript": "Learn essential interview skills to boost your confidence and improve your chances of success in the job market."
+    },
+    {
+      "id": 4,
+      "title": "Top Resume Tips for Professionals",
+      "type": "video",
+      "category": "career-advice",
+      "userType": ["graduate", "professional"],
+      "embedUrl": "https://www.youtube.com/embed/ppf9j8x0LA8",
+      "thumbnailUrl": "https://img.youtube.com/vi/ppf9j8x0LA8/hqdefault.jpg",
+      "transcript": "This guide explains how to write an effective resume that highlights your skills, achievements, and experience."
+    },
+    {
+      "id": 5,
+      "title": "Internship Experience & Career Growth",
+      "type": "video",
+      "category": "internships",
+      "userType": ["student", "graduate"],
+      "embedUrl": "https://www.youtube.com/embed/3s2gS3pFHPg",
+      "thumbnailUrl": "https://img.youtube.com/vi/3s2gS3pFHPg/hqdefault.jpg",
+      "transcript": "Real-life experiences of interns and how internships can shape your future career opportunities."
+    }
+  ]
+}

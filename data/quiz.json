@@ -1,0 +1,302 @@
+[
+  {
+    "id": "it_q1",
+    "question": "Which language is primarily used for styling web pages?",
+    "options": [
+      "HTML",
+      "CSS",
+      "Python"
+    ],
+    "answer": "CSS",
+    "tag": "CSS",
+    "field": "Information Technology"
+  },
+  {
+    "id": "it_q2",
+    "question": "What does \u201cJSX\u201d stand for in ReactJS?",
+    "options": [
+      "JavaScript XML",
+      "Java Syntax Extension",
+      "JSON Syntax"
+    ],
+    "answer": "JavaScript XML",
+    "tag": "ReactJS",
+    "field": "Information Technology"
+  },
+  {
+    "id": "it_q3",
+    "question": "Which of the following is a relational database?",
+    "options": [
+      "MongoDB",
+      "MySQL",
+      "Redis"
+    ],
+    "answer": "MySQL",
+    "tag": "MySQL",
+    "field": "Information Technology"
+  },
+  {
+    "id": "it_q4",
+    "question": "In cybersecurity, what does phishing mean?",
+    "options": [
+      "Testing software speed",
+      "Stealing information via fake messages",
+      "Encrypting data"
+    ],
+    "answer": "Stealing information via fake messages",
+    "tag": "Cybersecurity",
+    "field": "Information Technology"
+  },
+  {
+    "id": "it_q5",
+    "question": "Which is a popular version control system?",
+    "options": [
+      "Git",
+      "Node.js",
+      "React Native"
+    ],
+    "answer": "Git",
+    "tag": "Git",
+    "field": "Information Technology"
+  },
+  {
+    "id": "bus_q1",
+    "question": "What does KPI stand for?",
+    "options": [
+      "Key Performance Indicator",
+      "Knowledge Productivity Index",
+      "Key Process Instruction"
+    ],
+    "answer": "Key Performance Indicator",
+    "tag": "KPI",
+    "field": "Business & Management"
+  },
+  {
+    "id": "bus_q2",
+    "question": "Which pricing method is based on competitor prices?",
+    "options": [
+      "Value-based pricing",
+      "Cost-plus pricing",
+      "Competitor-based pricing"
+    ],
+    "answer": "Competitor-based pricing",
+    "tag": "Pricing",
+    "field": "Business & Management"
+  },
+  {
+    "id": "bus_q3",
+    "question": "SWOT analysis evaluates which factors?",
+    "options": [
+      "Strategy, Work, Operations, Tools",
+      "Strengths, Weaknesses, Opportunities, Threats",
+      "Systems, Workforce, Objectives, Targets"
+    ],
+    "answer": "Strengths, Weaknesses, Opportunities, Threats",
+    "tag": "SWOT",
+    "field": "Business & Management"
+  },
+  {
+    "id": "bus_q4",
+    "question": "Which department is mainly responsible for sales growth?",
+    "options": [
+      "Human Resources",
+      "Marketing & Sales",
+      "Finance"
+    ],
+    "answer": "Marketing & Sales",
+    "tag": "Marketing",
+    "field": "Business & Management"
+  },
+  {
+    "id": "bus_q5",
+    "question": "In project management, the critical path is:",
+    "options": [
+      "The longest path determining project duration",
+      "The shortest task sequence",
+      "The cheapest way to finish a project"
+    ],
+    "answer": "The longest path determining project duration",
+    "tag": "Critical Path",
+    "field": "Business & Management"
+  },
+  {
+    "id": "health_q1",
+    "question": "Which vitamin is essential for bone health?",
+    "options": [
+      "Vitamin D",
+      "Vitamin C",
+      "Vitamin A"
+    ],
+    "answer": "Vitamin D",
+    "tag": "Vitamin D",
+    "field": "Healthcare"
+  },
+  {
+    "id": "health_q2",
+    "question": "Which of the following is an infectious disease?",
+    "options": [
+      "Diabetes",
+      "Tuberculosis",
+      "Hypertension"
+    ],
+    "answer": "Tuberculosis",
+    "tag": "Tuberculosis",
+    "field": "Healthcare"
+  },
+  {
+    "id": "health_q3",
+    "question": "The normal human body temperature is around:",
+    "options": [
+      "35\u00b0C",
+      "36\u201337\u00b0C",
+      "39\u00b0C"
+    ],
+    "answer": "36\u201337\u00b0C",
+    "tag": "Temperature",
+    "field": "Healthcare"
+  },
+  {
+    "id": "health_q4",
+    "question": "Which device is used to measure blood pressure?",
+    "options": [
+      "Stethoscope",
+      "Thermometer",
+      "Sphygmomanometer"
+    ],
+    "answer": "Sphygmomanometer",
+    "tag": "Sphygmomanometer",
+    "field": "Healthcare"
+  },
+  {
+    "id": "health_q5",
+    "question": "Which healthcare field focuses on preventing diseases in the community?",
+    "options": [
+      "Surgery",
+      "Public Health",
+      "Radiology"
+    ],
+    "answer": "Public Health",
+    "tag": "Public Health",
+    "field": "Healthcare"
+  },
+  {
+    "id": "eng_q1",
+    "question": "Ohm\u2019s Law relates Voltage, Current, and:",
+    "options": [
+      "Power",
+      "Resistance",
+      "Frequency"
+    ],
+    "answer": "Resistance",
+    "tag": "Ohm",
+    "field": "Engineering"
+  },
+  {
+    "id": "eng_q2",
+    "question": "Which material is most commonly used in construction beams?",
+    "options": [
+      "Steel",
+      "Plastic",
+      "Glass"
+    ],
+    "answer": "Steel",
+    "tag": "Steel",
+    "field": "Engineering"
+  },
+  {
+    "id": "eng_q3",
+    "question": "CAD software is used for:",
+    "options": [
+      "Drawing and designing models",
+      "Chemical analysis",
+      "Accounting calculations"
+    ],
+    "answer": "Drawing and designing models",
+    "tag": "CAD",
+    "field": "Engineering"
+  },
+  {
+    "id": "eng_q4",
+    "question": "A bridge collapsing due to poor design is an issue of:",
+    "options": [
+      "Civil Engineering",
+      "Mechanical Engineering",
+      "Electrical Engineering"
+    ],
+    "answer": "Civil Engineering",
+    "tag": "Civil",
+    "field": "Engineering"
+  },
+  {
+    "id": "eng_q5",
+    "question": "Which renewable energy source uses turbines and water flow?",
+    "options": [
+      "Solar Energy",
+      "Hydropower",
+      "Geothermal"
+    ],
+    "answer": "Hydropower",
+    "tag": "Hydropower",
+    "field": "Engineering"
+  },
+  {
+    "id": "art_q1",
+    "question": "Which software is mainly used for photo editing?",
+    "options": [
+      "Adobe Photoshop",
+      "AutoCAD",
+      "Visual Studio Code"
+    ],
+    "answer": "Adobe Photoshop",
+    "tag": "Photoshop",
+    "field": "Creative Arts"
+  },
+  {
+    "id": "art_q2",
+    "question": "In design, RGB stands for:",
+    "options": [
+      "Red, Green, Blue",
+      "Real Graphic Balance",
+      "Random Gradient Base"
+    ],
+    "answer": "Red, Green, Blue",
+    "tag": "RGB",
+    "field": "Creative Arts"
+  },
+  {
+    "id": "art_q3",
+    "question": "Which principle focuses on arranging elements to show importance?",
+    "options": [
+      "Balance",
+      "Hierarchy",
+      "Contrast"
+    ],
+    "answer": "Hierarchy",
+    "tag": "Hierarchy",
+    "field": "Creative Arts"
+  },
+  {
+    "id": "art_q4",
+    "question": "A \u201cmockup\u201d in design means:",
+    "options": [
+      "A final product",
+      "A prototype or sample visualization",
+      "A coding framework"
+    ],
+    "answer": "A prototype or sample visualization",
+    "tag": "Mockup",
+    "field": "Creative Arts"
+  },
+  {
+    "id": "art_q5",
+    "question": "Which career belongs to Creative Arts?",
+    "options": [
+      "Accountant",
+      "Graphic Designer",
+      "Nurse"
+    ],
+    "answer": "Graphic Designer",
+    "tag": "Graphic Designer",
+    "field": "Creative Arts"
+  }
+]
