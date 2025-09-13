@@ -1,0 +1,42 @@
+{
+    "student": [
+      { "label": "Home", "path": "/home" },
+      { "label": "Career Bank", "path": "/career-bank" },
+      { "label": "Quiz", "path": "/quiz" },
+      { "label": "Multimedia", "path": "/multimedia" },
+      { "label": "Stories", "path": "/stories" },
+      { "label": "Resources", "path": "/resources" },
+      { "label": "Admission", "path": "/admission" },
+      { "label": "About", "path": "/about" },
+      { "label": "Contact", "path": "/contact" },
+      { "label": "Feedback", "path": "/feedback" },
+      { "label": "Bookmarks", "path": "/bookmarks" }
+    ],
+    "graduate": [
+      { "label": "Home", "path": "/home" },
+      { "label": "Career Bank", "path": "/career-bank" },
+      { "label": "Quiz", "path": "/quiz" },
+      { "label": "Multimedia", "path": "/multimedia" },
+      { "label": "Stories", "path": "/stories" },
+      { "label": "Resources", "path": "/resources" },
+      { "label": "Admission", "path": "/admission" },
+      { "label": "About", "path": "/about" },
+      { "label": "Contact", "path": "/contact" },
+      { "label": "Feedback", "path": "/feedback" },
+      { "label": "Bookmarks", "path": "/bookmarks" }
+    ],
+    "professional": [
+      { "label": "Home", "path": "/home" },
+      { "label": "Career Bank", "path": "/career-bank" },
+      { "label": "Quiz", "path": "/quiz" },
+      { "label": "Multimedia", "path": "/multimedia" },
+      { "label": "Stories", "path": "/stories" },
+      { "label": "Resources", "path": "/resources" },
+      { "label": "Admission", "path": "/admission" },
+      { "label": "About", "path": "/about" },
+      { "label": "Contact", "path": "/contact" },
+      { "label": "Feedback", "path": "/feedback" },
+      { "label": "Bookmarks", "path": "/bookmarks" }
+    ]
+  }
+  

@@ -1,0 +1,37 @@
+{
+  "mission": "To empower individuals to make confident career decisions by offering clear resources, interactive tools, and tailored guidance. We aim to simplify career exploration, foster informed choices, and support lifelong growth through accessible, engaging, and practical solutions that align with personal strengths and aspirations.",
+  "vision": "TTo establish a trusted career navigation platform that equips students, graduates, and professionals with practical tools, expert insights, and personalized pathways. We strive to bridge education and employment, fostering informed choices, long-term growth, and meaningful career success in a rapidly evolving global workforce.",
+  "ourStory": "NextStep Navigator began as a university initiative aimed at addressing a common challenge faced by students—navigating career choices with clarity and confidence. What started as a small project quickly evolved into a structured platform designed to guide young people, graduates, and professionals through the complexities of career planning. Built on research, collaboration, and real-world feedback, it combines practical tools with personalized insights. Our journey reflects a commitment to bridging the gap between education and industry, empowering individuals to make informed decisions and build meaningful career paths in today's dynamic and competitive environment.",
+  "usersServed": "Over 3,900 visitors have used the platform so far.",
+  "meetTheTeam": [
+    {
+      "fullName": "Tran Thi Bao Trang",
+      "role": "UX/UI Designer",
+      "email": "riva.trang@gmail.com",
+      "phone": "0345916276",
+      "photo": "/images/Trang.jpg"
+    },
+    {
+      "fullName": "Ho Hoang Sang",
+      "role": "Front-End Developer",
+      "email": "sang302010@gmail.com",
+      "phone": "0932766542",
+      "photo": "/images/Sang.jpg"
+    },
+    {
+      "fullName": "Nguyen Cao Tien",
+      "role": "Data Analyst",
+      "email": "caotien9203@gmail.com",
+      "phone": "0986620460",
+      "photo": "/images/Tien.jpg"
+    },
+    {
+      "fullName": "Nguyen Dinh Thuy",
+      "role": "Back-End Support",
+      "email": "dinhthuyfc8@gmail.com",
+      "phone": "0703227579",
+      "photo": "/images/Thuy.jpg"
+    }
+  ],
+  "values": ["Personalization", "User-friendly", "Accessible", "Practical Orientation"]
+}

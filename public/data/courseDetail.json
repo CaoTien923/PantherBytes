@@ -1,0 +1,1526 @@
+[
+  {
+    "id": "it1",
+    "title": "HTML5 Fundamentals",
+    "overview": "Learn the basics of HTML5 for building web pages.",
+    "objectives": [
+      "Understand the fundamentals of HTML5 Fundamentals",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of HTML5 Fundamentals",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "it2",
+    "title": "CSS for Beginners",
+    "overview": "Master styling techniques using Cascading Style Sheets.",
+    "objectives": [
+      "Understand the fundamentals of CSS for Beginners",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of CSS for Beginners",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "it3",
+    "title": "JavaScript Essentials",
+    "overview": "Understand core JavaScript concepts to make web pages interactive.",
+    "objectives": [
+      "Understand the fundamentals of JavaScript Essentials",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of JavaScript Essentials",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "it4",
+    "title": "ReactJS Basics",
+    "overview": "Introduction to ReactJS and building reusable components.",
+    "description": "Learn the fundamentals of ReactJS, including components, state management, and building interactive web applications.",
+    "field": "Information Technology",
+    "tags": ["basic", "frontend", "javascript"],
+    "userType": ["student", "professional"],
+    "objectives": [
+      "Understand the fundamentals of ReactJS Basics",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of ReactJS Basics",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "it5",
+    "title": "Git & Version Control",
+    "overview": "Learn Git for tracking changes and collaborating on code.",
+    "objectives": [
+      "Understand the fundamentals of Git & Version Control",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Git & Version Control",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "it6",
+    "title": "Cybersecurity Fundamentals",
+    "overview": "Basics of protecting systems from phishing and cyber threats.",
+    "objectives": [
+      "Understand the fundamentals of Cybersecurity Fundamentals",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Cybersecurity Fundamentals",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus1",
+    "title": "Introduction to KPIs",
+    "overview": "Learn how to define and track Key Performance Indicators.",
+    "objectives": [
+      "Understand the fundamentals of Introduction to KPIs",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Introduction to KPIs",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus2",
+    "title": "Business Strategy with SWOT",
+    "overview": "Analyze business environment using SWOT framework.",
+    "objectives": [
+      "Understand the fundamentals of Business Strategy with SWOT",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Business Strategy with SWOT",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus3",
+    "title": "Marketing & Sales Growth",
+    "overview": "Techniques to boost sales and build brand visibility.",
+    "objectives": [
+      "Understand the fundamentals of Marketing & Sales Growth",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Marketing & Sales Growth",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus4",
+    "title": "Pricing Strategies",
+    "overview": "Understand cost-plus, value-based and competitor pricing.",
+    "objectives": [
+      "Understand the fundamentals of Pricing Strategies",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Pricing Strategies",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus5",
+    "title": "Project Management Basics",
+    "overview": "Learn to plan, schedule, and manage projects effectively.",
+    "objectives": [
+      "Understand the fundamentals of Project Management Basics",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Project Management Basics",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus6",
+    "title": "Critical Path Method",
+    "overview": "Understand how to calculate project duration using CPM.",
+    "objectives": [
+      "Understand the fundamentals of Critical Path Method",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Critical Path Method",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "health1",
+    "title": "Nutrition and Vitamins",
+    "overview": "Study the role of vitamins in maintaining strong bones.",
+    "objectives": [
+      "Understand the fundamentals of Nutrition and Vitamins",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Nutrition and Vitamins",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "health2",
+    "title": "Infectious Diseases 101",
+    "overview": "Basics of common infectious diseases and prevention.",
+    "objectives": [
+      "Understand the fundamentals of Infectious Diseases 101",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Infectious Diseases 101",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "health3",
+    "title": "Human Body Basics",
+    "overview": "Learn about normal body temperature and vital signs.",
+    "objectives": [
+      "Understand the fundamentals of Human Body Basics",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Human Body Basics",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "health4",
+    "title": "Medical Devices Training",
+    "overview": "How to use medical devices for patient care.",
+    "objectives": [
+      "Understand the fundamentals of Medical Devices Training",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Medical Devices Training",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "health5",
+    "title": "Public Health Fundamentals",
+    "overview": "Learn principles of disease prevention at the community level.",
+    "objectives": [
+      "Understand the fundamentals of Public Health Fundamentals",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Public Health Fundamentals",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "health6",
+    "title": "First Aid Basics",
+    "overview": "Immediate actions to save lives during emergencies.",
+    "objectives": [
+      "Understand the fundamentals of First Aid Basics",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of First Aid Basics",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "eng1",
+    "title": "Electrical Basics & Ohm’s Law",
+    "overview": "Understand the relationship between voltage, current, and resistance.",
+    "objectives": [
+      "Understand the fundamentals of Electrical Basics & Ohm’s Law",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Electrical Basics & Ohm’s Law",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "eng2",
+    "title": "Steel Structures",
+    "overview": "Study the use of steel in construction and beam design.",
+    "objectives": [
+      "Understand the fundamentals of Steel Structures",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Steel Structures",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "eng3",
+    "title": "CAD for Engineers",
+    "overview": "Learn computer-aided design tools for engineering projects.",
+    "objectives": [
+      "Understand the fundamentals of CAD for Engineers",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of CAD for Engineers",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "eng4",
+    "title": "Civil Engineering Basics",
+    "overview": "Introduction to civil engineering concepts and infrastructure.",
+    "objectives": [
+      "Understand the fundamentals of Civil Engineering Basics",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Civil Engineering Basics",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "eng5",
+    "title": "Renewable Energy Systems",
+    "overview": "Study hydropower, solar, and wind technologies.",
+    "objectives": [
+      "Understand the fundamentals of Renewable Energy Systems",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Renewable Energy Systems",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "eng6",
+    "title": "Mechanical Systems",
+    "overview": "Basics of mechanical engineering and machine design.",
+    "objectives": [
+      "Understand the fundamentals of Mechanical Systems",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Mechanical Systems",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "art1",
+    "title": "Adobe Photoshop Basics",
+    "overview": "Learn essential tools in Photoshop for image editing.",
+    "objectives": [
+      "Understand the fundamentals of Adobe Photoshop Basics",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Adobe Photoshop Basics",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "art2",
+    "title": "Color Theory & RGB",
+    "overview": "Understand digital colors and how to use RGB in design.",
+    "objectives": [
+      "Understand the fundamentals of Color Theory & RGB",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Color Theory & RGB",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "art3",
+    "title": "Design Principles",
+    "overview": "Learn balance, hierarchy, and contrast in visual design.",
+    "objectives": [
+      "Understand the fundamentals of Design Principles",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Design Principles",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "art4",
+    "title": "Mockup & Prototyping",
+    "overview": "Create prototypes and mockups for design presentations.",
+    "objectives": [
+      "Understand the fundamentals of Mockup & Prototyping",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Mockup & Prototyping",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "art5",
+    "title": "UI/UX Design",
+    "overview": "Learn fundamentals of user interface and user experience.",
+    "objectives": [
+      "Understand the fundamentals of UI/UX Design",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of UI/UX Design",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "art6",
+    "title": "Graphic Design Career",
+    "overview": "Build a career path in the creative design industry.",
+    "objectives": [
+      "Understand the fundamentals of Graphic Design Career",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Graphic Design Career",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus7",
+    "title": "Advanced Leadership Skills",
+    "overview": "Develop strong leadership, emotional intelligence, and influence techniques.",
+    "objectives": [
+      "Understand the fundamentals of Advanced Leadership Skills",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Advanced Leadership Skills",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus8",
+    "title": "Organizational Change Management",
+    "overview": "Drive successful change and manage employee transition effectively.",
+    "objectives": [
+      "Understand the fundamentals of Organizational Change Management",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Organizational Change Management",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus9",
+    "title": "Strategic Decision Making",
+    "overview": "Master tools for long-term planning and competitive analysis.",
+    "objectives": [
+      "Understand the fundamentals of Strategic Decision Making",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Strategic Decision Making",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus10",
+    "title": "Enterprise Risk Management",
+    "overview": "Identify, assess, and control business risks at strategic level.",
+    "objectives": [
+      "Understand the fundamentals of Enterprise Risk Management",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Enterprise Risk Management",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus11",
+    "title": "Agile Project Management",
+    "overview": "Use Agile frameworks to improve flexibility and delivery in projects.",
+    "objectives": [
+      "Understand the fundamentals of Agile Project Management",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Agile Project Management",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus12",
+    "title": "Basics of Teamwork",
+    "overview": "Learn how to collaborate and communicate effectively in teams.",
+    "objectives": [
+      "Understand the fundamentals of Basics of Teamwork",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Basics of Teamwork",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus13",
+    "title": "Time Management for Beginners",
+    "overview": "Manage your time and daily priorities using simple tools.",
+    "objectives": [
+      "Understand the fundamentals of Time Management for Beginners",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Time Management for Beginners",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus14",
+    "title": "Introduction to Customer Service",
+    "overview": "Understand the principles of providing great customer experience.",
+    "objectives": [
+      "Understand the fundamentals of Introduction to Customer Service",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Introduction to Customer Service",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus15",
+    "title": "Fundamentals of Business Communication",
+    "overview": "Learn how to write emails, reports, and speak professionally.",
+    "objectives": [
+      "Understand the fundamentals of Fundamentals of Business Communication",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Fundamentals of Business Communication",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  },
+  {
+    "id": "bus16",
+    "title": "Basic Excel for Office Work",
+    "overview": "Master simple formulas, tables, and data entry in Excel.",
+    "objectives": [
+      "Understand the fundamentals of Basic Excel for Office Work",
+      "Gain core knowledge and practical application",
+      "Develop skills using related technologies",
+      "Build a small practical project",
+      "Prepare for more advanced learning"
+    ],
+    "modules": [
+      {
+        "title": "Module 1: Introduction",
+        "topics": [
+          "Overview of Basic Excel for Office Work",
+          "Real-world applications",
+          "Setting up the learning environment"
+        ]
+      },
+      {
+        "title": "Module 2: Core Concepts",
+        "topics": [
+          "Basic concepts",
+          "Hands-on practice",
+          "Application exercises"
+        ]
+      },
+      {
+        "title": "Module 3: Practical Application",
+        "topics": [
+          "Developing a small project",
+          "Applying knowledge in a real product"
+        ]
+      }
+    ],
+    "duration": "4 weeks"
+  }
+]
